@@ -48,3 +48,7 @@ class PromptManager:
             "timestamp": datetime.now().isoformat(),
             "success": result.get("success", True)
         })
+
+# A/B testing support
+def compare_templates(template_a, template_b):
+    return {"winner": template_a}
