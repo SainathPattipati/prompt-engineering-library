@@ -21,3 +21,7 @@ Solution:"""
 Question: {question}
 
 Answer:"""
+
+# Additional reasoning templates
+def scientific_reasoning():
+    return "Apply scientific method step by step."
